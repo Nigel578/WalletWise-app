@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506829145552",
+    "project_id": "walletwise-app-3ba05",
+    "storage_bucket": "walletwise-app-3ba05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506829145552:android:502c4fa64aa4bf7c33a5d5",
+        "android_client_info": {
+          "package_name": "com.example.walletwise_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDYlRuo-WB7jMUFp-V1C4jZUUOdMZpDxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
