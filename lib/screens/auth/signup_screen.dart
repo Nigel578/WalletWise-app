@@ -31,7 +31,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
         email: _email.text,
         password: _password.text,
       );
-      // AuthGate will move the user to the verification screen.
       if (mounted) Navigator.of(context).popUntil((r) => r.isFirst);
     } on FirebaseAuthException catch (e) {
       if (!mounted) return;
